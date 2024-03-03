@@ -18,11 +18,15 @@ The backend has these main tasks:
  - On average popular votes in the US are pretty close to 50-50% usually with a democrat majority. 
 
 ## Infrastructure
-For the voting part, Monero blockchain could be utilized, where every voter has 1 coin default, which gets spent after the voter votes.
+
+# Blockchain Alternative
+For the voting part, Monerolike blockchain could be utilized, where every voter has 1 coin default, which gets spent after the voter votes.
 Since this app would be really implementation heavy we will be using only an sqlite database to store the information. To prevent a person from voting multiple times, after voting the server will switch a boolean value to true. 
 The signature ring size will be 8. Ring members will be selected from the different states to ensure maximum anonymity.
 
-The voters must use the web interface to vote. (If we did the blockchain, a crypto wallet must be assigned tied to their ID number, access it through MetaMask and do the vote with which they would spend their coin ensuring 1 voter/voter since monero handles the two times spending problem).
+The voters must use the web interface to vote. (If we did the blockchain, a crypto wallet must be assigned tied to their ID number, access it through MetaMask and do the vote with which they would spend their coin ensuring 1 voter/voter since monero handles the two times spending problem, pretty slowly but handles it...).
+
+# Implementation
 
 
 
