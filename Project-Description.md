@@ -7,12 +7,23 @@ The backend has these main tasks:
  - Guaranteeing that one person can only vote once
  - Votes can only be registered in the specified time interval
  - Running simulation
-   (https://en.wikipedia.org/wiki/Ring_signature) which provides anonymity for each voter securing the election's anonim and confidential rule of an election in a liberal democracy. (No rigged elections Liddle Donny, since all the elections can be verified quickly)
+   (https://en.wikipedia.org/wiki/Ring_signature) which provides anonymity for each voter securing the election's anonim and confidential rule of an election in a liberal democracy. (No rigged election claims for Liddle Donny, since all the votes can be verified quickly)
  - Fill the DB with dummy data
 
 # Voting 
 ## Simulation
  - Voters can choose from a party (DEM/REP) with a 65% voting participation (voting participation rate in the US of the 2020 presidential elections)
- 
  - Only counts the popular vote (I hate the electorate system)
- - To ensure the authenticity of the votes, each vote is signed with an [RSA-based ring signature]
+ - To ensure the authenticity of the votes, each vote is signed with an [RSA-based ring signature] 
+ - On average popular votes in the US are pretty close to 50-50% usually with a democrat majority. 
+
+## Infrastructure
+For the voting part, Monero blockchain could be utilized, where every voter has 1 coin default, which gets spent after the voter votes.
+Since this app would be really implementation heavy we will be using only an sqlite database to store the information. To prevent a person from voting multiple times, after voting the server will switch a boolean value to true. 
+The signature ring size will be 8. Ring members will be selected from the different states to ensure maximum anonymity.
+
+The voters must use the web interface to vote. (If we did the blockchain, a crypto wallet must be assigned tied to their ID number, access it through MetaMask and do the vote with which they would spend their coin ensuring 1 voter/voter since monero handles the two times spending problem).
+
+
+
+
