@@ -12,7 +12,7 @@ The backend has these main tasks:
 
 # Voting 
 ## Simulation
- - Voters can choose from a party (DEM/REP) with a 65% voting participation (voting participation rate in the US of the 2020 presidential elections)
+ - Voters can choose from two parties (DEM/REP) with a 65% voting participation (voting participation rate in the US of the 2020 presidential elections)
  - Only counts the popular vote (I hate the electorate system)
  - To ensure the authenticity of the votes, each vote is signed with an [RSA-based ring signature] 
  - On average popular votes in the US are pretty close to 50-50% usually with a democrat majority. 
