@@ -28,6 +28,8 @@ The voters must use the web interface to vote. (If we did the blockchain, a cryp
 
 Monero is a good solution for the task, since its writing and reading speed is fast, hides true addresses and utilizes ring signatures to anonymize transactions.
 
+States with the highest headcount (Florida, Texas, California, New York, etc.) will need the most working nodes while the middle of the US might only get 3 or 4.
+
 ### Implementation
 
 The version which will be implemented is with an sqlite database, where voters will be assigned an RSA key pair and stored in the db (Could not find open source and easy to use and easy to setup PKI tool which could handle RSA certificates and keys).
